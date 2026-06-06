@@ -3,11 +3,11 @@ from frappe import _
 
 app_name = "non_profit"
 app_title = "Non Profit"
-app_publisher = "Frappe"
+app_publisher = "Biz Technology Solutions"
 app_description = "Non Profit"
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"
-app_email = "pandikunta@frappe.io"
+app_email = "dev@ethiobiz.et"
 app_license = "MIT"
 
 required_apps = ["erpnext"]

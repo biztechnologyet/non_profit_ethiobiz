@@ -21,7 +21,7 @@ def before_tests():
 		setup_complete({
 			"currency"          :"USD",
 			"full_name"         :"Test User",
-			"company_name"      :"Frappe Care LLC",
+			"company_name"      :"Biz Care LLC",
 			"timezone"          :"America/New_York",
 			"company_abbr"      :"WP",
 			"industry"          :"Healthcare",
